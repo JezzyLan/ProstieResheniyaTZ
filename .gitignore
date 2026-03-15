@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Docker
+.docker/
+
+# Environment
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
